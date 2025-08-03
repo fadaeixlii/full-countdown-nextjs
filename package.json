@@ -1,0 +1,61 @@
+{
+  "name": "full-countdown-nextjs",
+  "version": "1.0.0",
+  "description": "A comprehensive countdown timer package for Next.js with multiple formatting options and features",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src --ext .ts,.tsx",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "countdown",
+    "timer",
+    "nextjs",
+    "react",
+    "hook",
+    "typescript",
+    "date",
+    "time",
+    "internationalization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fadaeixlii/full-countdown-nextjs"
+  },
+  "bugs": {
+    "url": "https://github.com/fadaeixlii/full-countdown-nextjs/issues"
+  },
+  "homepage": "https://github.com/fadaeixlii/full-countdown-nextjs#readme",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@testing-library/react-hooks": "^8.0.1",
+    "@types/jest": "^29.5.0",
+    "@types/node": "^18.15.11",
+    "@types/react": "^18.0.33",
+    "@types/react-dom": "^18.0.11",
+    "@typescript-eslint/eslint-plugin": "^5.57.1",
+    "@typescript-eslint/parser": "^5.57.1",
+    "eslint": "^8.38.0",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.4"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
